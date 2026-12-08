@@ -1,0 +1,150 @@
+1. Connection Failures
+Approach to solve:
+- Ask which device, operating system and app version the customer uses, and the exact error shown (for example "Connection Failed" or "Authentication error").
+- Check the account is active and the subscription has not expired.
+- Ask the customer to switch protocol in Settings > Protocol: try WireGuard first, then OpenVPN (UDP), then OpenVPN (TCP), which works best on restrictive networks such as hotels and offices.
+- Ask them to try a different server location, and to restart the app and the device.
+- If no protocol or server works, ask for the diagnostic log (Help > Send diagnostics) and escalate to the network team with the log ID.
+
+Sample reply:
+Hello [Name],
+I'm sorry you can't connect. Could you tell me which device you're using and the exact error message? In the meantime, please open Settings > Protocol and try WireGuard, then OpenVPN (TCP), and connect to a different server. If none of that works, send us a diagnostic log from Help > Send diagnostics and I'll pass it to our network team.
+
+2. Frequent Disconnections
+Approach to solve:
+- Ask how often the connection drops and whether it happens on Wi-Fi, mobile data or both.
+- Ask the customer to turn off battery optimization for the app on Android, and to keep the app open in the background on iOS.
+- Suggest switching protocol; WireGuard reconnects fastest after a network change.
+- On unstable networks, ask the customer to lower the MTU to 1380 in Settings > Advanced.
+- Confirm the kill switch is on, so traffic stops rather than leaking while the app reconnects.
+
+Sample reply:
+Hello [Name],
+I'm sorry the connection keeps dropping. Please try switching to WireGuard, and if that doesn't help, lower the MTU to 1380 under Settings > Advanced. On Android, also turn off battery optimization for the app, as it can close the connection in the background.
+
+3. Slow Speeds
+Approach to solve:
+- Ask the customer to run a speed test with the VPN off and then on, and share both results; a 10 to 30% drop is normal.
+- Suggest connecting to the nearest server, or using Quick Connect, which picks the fastest one.
+- Recommend WireGuard, which is usually the fastest protocol.
+- Ask them to check whether other devices or apps are using the bandwidth.
+- If one server is much slower than its neighbours, report it to the network team with the server name.
+
+Sample reply:
+Hello [Name],
+I'm sorry things are slow. Could you run a speed test with the VPN off and then on, and send me both results? Connecting to your nearest server with WireGuard usually gives the best speed, so please try that too.
+
+4. Streaming Services and Blocked Content
+Approach to solve:
+- Ask which service and which country's library the customer is trying to use.
+- Recommend the servers marked "Streaming" in the app; standard servers are not guaranteed to work with streaming services.
+- Ask them to clear the browser cache and cookies, or to use a private window, after switching server.
+- On TVs and set-top boxes, recommend the Smart DNS setting.
+- We cannot guarantee access to any particular service or library; never promise that one will work.
+
+Sample reply:
+Hello [Name],
+Please try one of the servers marked "Streaming" in the app, then clear your browser's cache and cookies or use a private window. Streaming services change their blocks often, so I can't guarantee access, but those servers give the best chance.
+
+5. IP and DNS Leaks
+Approach to solve:
+- Ask the customer to run a test at ipleak.net or dnsleaktest.com while connected, and share the result.
+- Check that the kill switch and DNS leak protection are both turned on in Settings > Privacy.
+- If the test still shows their real DNS servers, ask them to disable IPv6 in their network settings; IPv6 traffic can bypass the tunnel on some routers.
+- Ask them to turn off any browser extension that sets its own DNS or proxy.
+- A confirmed leak with all protections on is a security issue: escalate it to the security team the same day.
+
+Sample reply:
+Hello [Name],
+Thanks for flagging this. Please make sure the kill switch and DNS leak protection are on under Settings > Privacy, then run the test at ipleak.net again. If it still shows your real DNS servers, disabling IPv6 in your network settings usually fixes it. Let me know the result.
+
+6. Installation and Update Errors
+Approach to solve:
+- Ask for the operating system and version and the exact error message.
+- Supported systems: Windows 10 and 11, macOS 13 and later, iOS 16 and later, Android 10 and later.
+- Ask the customer to uninstall the app, restart, and install the latest version from our website.
+- If the installer keeps failing, send the offline installer link, which installs without downloading extra files.
+- Escalate errors that remain after a clean reinstall to the apps team, with the error text and system version.
+
+Sample reply:
+Hello [Name],
+I'm sorry the install keeps failing. Which version of Windows are you on, and what error do you see? Please uninstall the app, restart your computer and try again. I've also sent you a link to our offline installer, which often works when the standard installer fails.
+
+7. Device Limit Reached
+Approach to solve:
+- The Standard plan allows 5 devices at the same time, and the Family plan allows 10.
+- Show the customer how to see and sign out devices in the account portal under Devices.
+- Devices that have not connected for 30 days are signed out automatically.
+- If they need more devices, explain the Family plan and how to upgrade; the price difference is prorated.
+
+Sample reply:
+Hello [Name],
+You've reached your plan's device limit. You can sign out devices you no longer use in the account portal under Devices. If you need more at the same time, the Family plan allows 10, and I can help you upgrade.
+
+8. Billing and Subscriptions
+Approach to solve:
+- Ask for the account email and the last four digits of the card; never ask for full card details.
+- Check the subscription status, plan and renewal date before replying.
+- If a renewal failed, ask the customer to update their payment method in the account portal; access returns as soon as payment succeeds.
+- Customers can cancel auto-renewal at any time; they keep access until the end of the paid period.
+- App Store and Google Play subscriptions are billed by Apple or Google; direct the customer to them for changes and refunds.
+- Escalate disputed charges to the billing team.
+
+Sample reply:
+Hello [Name],
+I can see your renewal didn't go through. Please update your payment method in the account portal under Billing; your access will come back as soon as the payment succeeds.
+
+9. Server Outages and Maintenance
+Approach to solve:
+- Check the status page for incidents and scheduled maintenance before replying.
+- If a location is affected, tell the customer and suggest the nearest working location.
+- Scheduled maintenance is announced on the status page 48 hours ahead and usually lasts under an hour.
+- If the customer reports a problem that is not on the status page, collect the server name and time and report it to the network team.
+
+Sample reply:
+Hello [Name],
+Our status page shows maintenance on the Frankfurt servers right now, which should finish within the hour. In the meantime, please connect to Amsterdam or Zurich, which are working normally.
+
+10. Account Access and Security
+Approach to solve:
+- For a forgotten password, the customer resets it from the sign-in page; never send or set a password for them.
+- If the customer is locked out after too many attempts, the lock lifts after 15 minutes.
+- If they suspect someone else used their account, ask them to reset their password, turn on two-factor authentication and sign out all devices in the account portal.
+- Verify identity by asking the customer to write from the account email before changing any account details.
+- Escalate suspected account takeovers to the security team.
+
+Sample reply:
+Hello [Name],
+I'm sorry you're locked out. Please reset your password from the sign-in page using "Forgot password". If you think someone else accessed your account, also turn on two-factor authentication and sign out all devices from the account portal.
+
+11. Refund Requests
+Approach to solve:
+- New subscriptions bought on our website have a 30-day money-back guarantee, with no questions asked.
+- Refunds go back to the original payment method within 5 to 10 business days.
+- Renewals can be refunded within 14 days if the account has not been used since the renewal.
+- Refunds outside these windows need approval from the billing team; do not promise one.
+
+Sample reply:
+Hello [Name],
+Your subscription is within our 30-day money-back guarantee, so I've processed a full refund. It will reach your original payment method within 5 to 10 business days.
+
+12. Privacy and Logging Questions
+Approach to solve:
+- We keep no logs of browsing activity, connection timestamps or IP addresses.
+- We do keep the account email, payment records and the number of devices connected, which are needed to run the service.
+- Point the customer to the privacy policy and the latest independent audit report on our website.
+- Send requests from law enforcement or about legal matters to the legal team; do not answer them yourself.
+
+Sample reply:
+Hello [Name],
+We don't log your browsing activity, connection times or IP addresses. We only keep what's needed to run your account, such as your email and payment records. Our privacy policy and the latest independent audit report are both on our website.
+
+13. Escalation
+Approach to solve:
+- Escalate to a senior agent when a problem is not solved after two contacts, the customer asks for a manager, or the issue involves security, a legal threat or a chargeback.
+- Before escalating, collect the device, app version, diagnostic log ID and the steps already tried.
+- Tell the customer that a senior agent will reply within 1 business day.
+
+Sample reply:
+Hello [Name],
+I'm sorry we haven't solved this yet. I've passed your case, with everything we've tried so far, to a senior agent, who will reply within 1 business day.

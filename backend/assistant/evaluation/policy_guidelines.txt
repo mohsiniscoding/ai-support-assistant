@@ -1,0 +1,18 @@
+1. Late Deliveries
+Approach to solve:
+- Apologise for the delay and check the tracking in the system.
+- Offer a 15% discount code when an order is more than 7 days late.
+- Give the customer the new delivery date once the courier confirms it.
+
+Sample reply:
+Hello [Name],
+I'm sorry your order is late. I've applied a 15% discount code to your account and will send the new delivery date shortly.
+
+2. Address Changes
+Approach to solve:
+- Update the delivery address if the order has not shipped yet.
+- If it has shipped, ask the courier to redirect the parcel.
+
+Sample reply:
+Hello [Name],
+I've updated your delivery address. Your order will go to the new address.

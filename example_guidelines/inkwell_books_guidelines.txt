@@ -1,0 +1,119 @@
+1. Shipping Delays and Lost Parcels
+Approach to solve:
+- Apologize for the delay and confirm the order number and delivery address.
+- Check the tracking status in the order system before replying.
+- Standard delivery takes 3 to 5 business days; express delivery takes 1 to 2.
+- If tracking has not updated for 5 business days, open a trace with the courier and give the customer an updated delivery estimate.
+- If the courier marks the parcel as lost, or it is more than 10 business days late, offer a free replacement sent by express delivery or a full refund.
+- Offer a goodwill discount code for delays caused by us or the courier.
+- Never promise a delivery date the courier has not confirmed.
+
+Sample reply:
+Hello [Name],
+I'm sorry your order hasn't arrived yet. I've checked the tracking and opened a trace with the courier, and I'll update you with a new delivery date as soon as they confirm it. As an apology for the wait, I've added a 10% discount code to your account. If the parcel turns out to be lost, we'll send a replacement by express delivery at no cost.
+
+2. Wrong Item Delivered
+Approach to solve:
+- Apologize and ask the customer to confirm the title they received and the title they ordered.
+- Ask for a photo of the item and the packing slip if the titles are unclear.
+- Ship the correct title by express delivery at no extra cost as soon as it is confirmed.
+- Email a prepaid return label for the wrong item; the customer has 30 days to send it back.
+- If the correct title is out of stock, offer a full refund or a similar title of equal value.
+
+Sample reply:
+Hello [Name],
+I'm sorry you received the wrong book. Could you confirm the title you received and the one you ordered? Once I have that, I'll send the correct book by express delivery and email you a prepaid return label for the wrong one. There's no rush to return it; you have 30 days.
+
+3. Damaged or Defective Books
+Approach to solve:
+- Express regret and ask for a photo of the damage (torn covers, water damage, missing or misprinted pages).
+- Damage reported within 14 days of delivery qualifies for a free replacement or a full refund, whichever the customer prefers.
+- Do not ask the customer to return a damaged book worth under $25; for more expensive items, email a prepaid return label.
+- Send replacements by express delivery.
+- If the same title arrives damaged twice, escalate to the fulfilment team to check the packaging.
+
+Sample reply:
+Hello [Name],
+I'm sorry your book arrived damaged. Could you send a photo of the damage? As soon as I have it, I can send a replacement by express delivery or issue a full refund, whichever you prefer.
+
+4. Returns and Refunds
+Approach to solve:
+- Books in their original condition can be returned within 30 days of delivery for a full refund.
+- E-books and audiobooks can be refunded within 7 days if they have not been downloaded or played.
+- Email a prepaid return label for orders within the US; for international orders, the customer pays return shipping unless the item was wrong or damaged.
+- Refunds go back to the original payment method within 5 business days of the return arriving.
+- Items returned after 30 days, or in used condition, can only receive store credit; offer it politely.
+
+Sample reply:
+Hello [Name],
+You can return the book within 30 days of delivery for a full refund. I've emailed you a prepaid return label; once the parcel reaches us, the refund will go back to your original payment method within 5 business days.
+
+5. Payment and Billing Problems
+Approach to solve:
+- Ask for the order number and the last four digits of the card; never ask for the full card number or security code.
+- A pending charge that has not been captured usually disappears within 3 to 5 business days; explain this before taking action.
+- For a duplicate charge, confirm both transactions in the payment system and refund the duplicate the same day.
+- If a payment failed or is stuck as pending, ask the customer to retry payment from the order page or use another card.
+- Escalate chargebacks and suspected fraud to the finance team; do not discuss them in detail.
+
+Sample reply:
+Hello [Name],
+I'm sorry about the double charge. I can see both payments for order [Order number], and I've refunded the duplicate today. It can take up to 5 business days for your bank to show it.
+
+6. Order Changes and Cancellations
+Approach to solve:
+- Orders can be changed or cancelled free of charge until they are packed, usually within 2 hours of being placed.
+- Check the order status before promising anything.
+- If the order has not been packed, update the address, items or delivery speed, or cancel it with a full refund.
+- If it has already shipped, the customer can refuse delivery or return it within 30 days instead.
+- Pre-orders can be cancelled at any time before release.
+
+Sample reply:
+Hello [Name],
+Your order hasn't been packed yet, so I've updated the delivery address to the one you gave me. You'll receive an updated confirmation email shortly.
+
+7. Out of Stock and Backorders
+Approach to solve:
+- Check the expected restock date in the stock system.
+- A backorder ships automatically when stock arrives; the customer is not charged until it ships.
+- If the restock date is more than 3 weeks away, offer to cancel with a full refund or to suggest a similar title or a different edition.
+- Offer to email the customer when the title is back in stock.
+- Out-of-print titles cannot be backordered; say so clearly and suggest alternatives.
+
+Sample reply:
+Hello [Name],
+That title is on backorder and is expected back in stock on [Date]. Your order will ship automatically as soon as it arrives, and you won't be charged until then. If you'd rather not wait, I can cancel it or suggest a similar title.
+
+8. Gift Cards and Promo Codes
+Approach to solve:
+- Gift cards are valid for 3 years from purchase and can be used on books, e-books and audiobooks.
+- If a gift card shows a zero balance, check its transaction history before replying.
+- Promo codes cannot be combined, and they do not apply to gift cards or to orders already placed.
+- If a valid code failed at checkout, apply the discount as a partial refund on the order.
+- Lost gift cards can only be replaced if the customer has the purchase receipt.
+
+Sample reply:
+Hello [Name],
+I'm sorry the code didn't work at checkout. I've checked it, and it was valid for your order, so I've refunded the discount to your original payment method. It should appear within 5 business days.
+
+9. Account and Privacy Requests
+Approach to solve:
+- Verify the customer's identity by asking them to reply from the email address on the account.
+- Password resets are done by the customer from the sign-in page; never set or share a password.
+- Requests to delete an account or to export personal data are completed within 30 days; confirm the request and log it for the privacy team.
+- Explain that order records must be kept for 6 years for tax purposes, even after an account is deleted.
+
+Sample reply:
+Hello [Name],
+I've logged your request to delete your account, and it will be completed within 30 days. We're required to keep order records for tax purposes, but your profile, saved addresses and wish lists will be removed.
+
+10. Complaints and Escalation
+Approach to solve:
+- Listen, acknowledge the frustration and summarize the problem in your own words.
+- Escalate to a team lead when the customer asks for a manager, threatens legal action or a chargeback, or the issue has not been solved after two contacts.
+- Tell the customer who will contact them and by when; team leads reply within 1 business day.
+- Do not offer compensation beyond these guidelines without a team lead's approval.
+
+Sample reply:
+Hello [Name],
+I'm sorry this still hasn't been resolved, and I understand how frustrating that is. I've passed your case to a team lead, who will contact you within 1 business day.
